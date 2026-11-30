@@ -1,8 +1,8 @@
 cask "sevenz" do
   version "26.6.11"
-  sha256 "cad8d3057a4a234f8e61c1bdaa4544839b5a140a0ed38cd172c619e812a0a43f"
+  sha256 "086263e18b033ab3553500384fe327c732806146f9fcb3877c02f4c28c0a92a0"
 
-  url "https://github.com/cypherworld/tap/releases/download/sevenz-v#{version}/SevenZ-#{version}-arm64.zip"
+  url "https://github.com/cypherworld/SevenZ/releases/download/v#{version}/SevenZ-#{version}-arm64.zip"
   name "SevenZ"
   desc "Native pure-Rust macOS AppKit archive manager (7z, RAR, ZIP, TAR)"
   homepage "https://github.com/cypherworld/SevenZ"
