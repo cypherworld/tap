@@ -11,13 +11,13 @@ brew trust cypherworld/tap
 
 ## Available Apps
 
-| App | Cask | Platform | Summary |
-| --- | --- | --- | --- |
-| **SevenZ** | `sevenz` | macOS 14+ (Apple Silicon / `arm64`) | Native pure-Rust AppKit archive manager for `.7z`, `.rar`, `.zip`, and `.tar.*` archives |
+| App | Cask | Platform | Source | Summary |
+| --- | --- | --- | --- | --- |
+| **SevenZ** | `sevenz` | macOS 14+ (Apple Silicon / `arm64`) | [cypherworld/SevenZ](https://github.com/cypherworld/SevenZ) | Native pure-Rust AppKit archive manager for `.7z`, `.rar`, `.zip`, and `.tar.*` archives |
 
 ### SevenZ (`cypherworld/tap/sevenz`)
 
-**SevenZ** is a native pure-Rust macOS AppKit archive manager built around a safe-Rust port of 7-Zip 26.06 core primitives.
+**SevenZ** ([source code](https://github.com/cypherworld/SevenZ)) is a native pure-Rust macOS AppKit archive manager built around a safe-Rust port of [7-Zip 26.06](https://www.7-zip.org/) core primitives.
 
 - **Supported Formats**:
   - `.7z` (create, browse, test, extract; LZMA2, LZMA, Copy/Store, solid archives, BCJ/BCJ2/Delta filters)
@@ -28,6 +28,7 @@ brew trust cypherworld/tap
   - Three switchable interface themes (**Native macOS** `⌘1`, **Ribbon Pro** `⌘2`, **Classic** `⌘3`)
   - Folder sidebar, multi-column entry browser, live search, and drag-and-drop archive opening/creation
   - Finder integration: `Open With…`, Finder `Services` (`Extract with SevenZ`, `Compress with SevenZ…`, `Inspect in SevenZ`), and `Reveal in Finder` (`⌥⌘R`)
+- **Credits**: Based on [7-Zip](https://www.7-zip.org/) by **Igor Pavlov** and the original 7-Zip and Rust ecosystem authors.
 
 #### Install
 

@@ -5,7 +5,7 @@ cask "sevenz" do
   url "https://github.com/cypherworld/tap/releases/download/sevenz-v#{version}/SevenZ-#{version}-arm64.zip"
   name "SevenZ"
   desc "Native pure-Rust macOS AppKit archive manager (7z, RAR, ZIP, TAR)"
-  homepage "https://github.com/cypherworld/tap"
+  homepage "https://github.com/cypherworld/SevenZ"
 
   depends_on macos: ">= :sonoma"
   depends_on arch: :arm64
