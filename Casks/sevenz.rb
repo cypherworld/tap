@@ -7,6 +7,11 @@ cask "sevenz" do
   desc "Native pure-Rust macOS AppKit archive manager (7z, RAR, ZIP, TAR)"
   homepage "https://github.com/cypherworld/SevenZ"
 
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
   depends_on macos: ">= :sonoma"
   depends_on arch: :arm64
 
