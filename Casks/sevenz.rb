@@ -17,11 +17,6 @@ cask "sevenz" do
 
   app "SevenZ.app"
 
-  postflight do
-    system_command "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
-                   args: ["-f", "#{appdir}/SevenZ.app"]
-  end
-
   zap trash: [
     "~/Library/Application Support/SevenZ",
     "~/Library/Preferences/com.sevenz.macos.plist",
